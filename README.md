@@ -59,7 +59,7 @@ Nivonix AI is a full-stack web application that provides an intelligent chatbot 
 ## Project Structure
 
 ```
-Nivonix/
+AI-Chatbot/
 ├── Frontend/
 │   ├── src/
 │   │   ├── App.jsx              # Main app component
@@ -192,14 +192,6 @@ npm install
 npm start
 ```
 
-## Deployment Considerations
-
-- Update API URLs from localhost to production backend
-- Update CORS origins to match frontend domain
-- Use strong JWT_SECRET in production
-- Enable HTTPS for secure communication
-- Set up environment variables on hosting platform
-- Configure MongoDB Atlas for production database
 
 ## Future Enhancements
 
