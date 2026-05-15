@@ -1,10 +1,7 @@
-# Nivonix AI - Project Description
+# Agentic AI Chatbot | LLM-powered Conversational Assistant
 
 ## Overview
 Nivonix AI is a full-stack web application that provides an intelligent chatbot interface powered by Google's Gemini API. Users can have persistent conversations, manage multiple chat threads, and access their chat history across sessions.
-
-#### Live Link : https://nivonix-ai-chatbot.vercel.app/
-#### Backend Link : https://nivonix-ai-chatbot-1.onrender.com
 
 ## Key Features
 
@@ -173,6 +170,28 @@ GOOGLE_CLIENT_ID=your_google_client_id
 GOOGLE_CLIENT_SECRET=your_google_client_secret
 ```
 
+## Installation & Setup
+
+### Prerequisites
+- Node.js (v14 or higher)
+- npm or yarn
+- MongoDB Atlas account
+- Google API credentials
+
+### Frontend Setup
+```bash
+cd Frontend
+npm install
+npm run dev
+```
+
+### Backend Setup
+```bash
+cd backend
+npm install
+npm start
+```
+
 ## Deployment Considerations
 
 - Update API URLs from localhost to production backend
@@ -194,20 +213,22 @@ GOOGLE_CLIENT_SECRET=your_google_client_secret
 - Multi-language support
 - Conversation export (PDF/JSON)
 
-## Getting Started
+## Project Team
 
-### Frontend
-```bash
-cd Frontend
-npm install
-npm run dev
-```
+**Original Developer**: Niharika Ramishetty
 
-### Backend
-```bash
-cd backend
-npm install
-npm start
-```
+## License
 
-Devloper : Niharika Ramishetty
+This project is provided as-is for development and educational purposes.
+
+## Contributing
+
+Contributions are welcome! Please feel free to submit pull requests or open issues for bugs and feature requests.
+
+## Support
+
+For issues, questions, or suggestions, please reach out to the development team.
+
+---
+
+## Developer : Sadiya 
