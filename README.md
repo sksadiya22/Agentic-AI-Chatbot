@@ -1,7 +1,7 @@
 # Agentic AI Chatbot | LLM-powered Conversational Assistant
 
 ## Overview
-Nivonix AI is a full-stack web application that provides an intelligent chatbot interface powered by Google's Gemini API. Users can have persistent conversations, manage multiple chat threads, and access their chat history across sessions.
+AI Chatbot is a full-stack web application that provides an intelligent chatbot interface powered by Google's Gemini API. Users can have persistent conversations, manage multiple chat threads, and access their chat history across sessions.
 
 ## Key Features
 
@@ -205,9 +205,6 @@ npm start
 - Multi-language support
 - Conversation export (PDF/JSON)
 
-## Project Team
-
-**Original Developer**: Niharika Ramishetty
 
 ## License
 
@@ -223,4 +220,4 @@ For issues, questions, or suggestions, please reach out to the development team.
 
 ---
 
-## Developer : Sadiya 
+** Developer ** : Sadiya 
